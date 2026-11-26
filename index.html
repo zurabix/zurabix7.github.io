@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Галерея-слайдер</title>
+    
+    <!-- Подключение стилей Slick Slider -->
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css"/>
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick-theme.css"/>
+    
+    <style>
+        /* --- Стили для нашей галереи --- */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+        }
+
+        .slider-container {
+            width: 90%;
+            max-width: 900px;
+            margin: 0 auto;
+            position: relative;
+            padding: 20px 0;
+        }
+
+        /* Стили для изображений */
+        .slider-item img {
+            width: 100%;
+            height: auto;
+            display: block;
+            border-radius: 8px; /* Для красоты */
+            object-fit: cover;
+        }
+
+        /* --- Настройка стрелок (чтобы были как на картинке из задания) --- */
+        .slick-prev, .slick-next {
+            width: 40px;
+            height: 40px;
+            z-index: 10;
+        }
+        
+        .slick-prev:before, .slick-next:before {
+            font-size: 40px;
+            color: #333; /* Темный цвет стрелок */
+            opacity: 0.8;
+        }
+
+        /* --- Стили для пейджера (точек) --- */
+        .slick-dots {
+            position: relative;
+            bottom: -20px;
+            display: flex !important;
+            justify-content: center;
+            padding: 0;
+            list-style: none;
+        }
+
+        .slick-dots li {
+            margin: 0 5px;
+        }
+
+        .slick-dots li button {
+            font-size: 0;
+            width: 15px;
+            height: 15px;
+            border-radius: 50%;
+            background-color: #ccc;
+            border: 1px solid #999;
+            padding: 0;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+
+        .slick-dots li.slick-active button {
+            background-color: #007bff; /* Синий цвет для активной точки */
+            border-color: #007bff;
+        }
+
+        /* Убираем стандартные стили кнопок Slick, чтобы они не мешали */
+        .slick-prev, .slick-next {
+            background: transparent;
+            border: none;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="slider-container">
+        <div class="slider">
+            <!-- 8 одинаковых изображений -->
+            <div class="slider-item"><img src="1.jpg" alt="Изображение 1"></div>
+            <div class="slider-item"><img src="2.jpg" alt="Изображение 2"></div>
+            <div class="slider-item"><img src="3.jpg" alt="Изображение 3"></div>
+            <div class="slider-item"><img src="4.jpg" alt="Изображение 4"></div>
+            <div class="slider-item"><img src="5.jpg" alt="Изображение 5"></div>
+            <div class="slider-item"><img src="6.jpg" alt="Изображение 6"></div>
+            <div class="slider-item"><img src="7.jpg" alt="Изображение 7"></div>
+            <div class="slider-item"><img src="8.jpg" alt="Изображение 8"></div>
+        </div>
+    </div>
+
+    <!-- Подключение jQuery (используем ваш локальный файл) -->
+    <script src="jquery-3.4.1.min.js"></script>
+    <!-- Подключение Slick Slider (лучше скачать локально, но для примера через CDN) -->
+    <script src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
+    
+    <!-- Наш скрипт инициализации -->
+    <script src="my.js"></script>
+</body>
+</html>
